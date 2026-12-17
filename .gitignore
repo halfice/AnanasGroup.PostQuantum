@@ -1,0 +1,9 @@
+# Build outputs
+bin/
+obj/
+
+# Local package artifacts
+artifacts/
+
+# Temporary API inspection helper
+tmpinspect/

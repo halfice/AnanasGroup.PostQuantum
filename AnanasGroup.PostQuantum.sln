@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnanasGroup.PostQuantum", "src\AnanasGroup.PostQuantum\AnanasGroup.PostQuantum.csproj", "{B6B2E7C7-2B57-41F0-986D-89070E4C0B78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnanasGroup.PostQuantum.Tests", "tests\AnanasGroup.PostQuantum.Tests\AnanasGroup.PostQuantum.Tests.csproj", "{2F7F6A9C-1C20-4E8D-8B1A-57C9E3767E7D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6B2E7C7-2B57-41F0-986D-89070E4C0B78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6B2E7C7-2B57-41F0-986D-89070E4C0B78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F7F6A9C-1C20-4E8D-8B1A-57C9E3767E7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F7F6A9C-1C20-4E8D-8B1A-57C9E3767E7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6B2E7C7-2B57-41F0-986D-89070E4C0B78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6B2E7C7-2B57-41F0-986D-89070E4C0B78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F7F6A9C-1C20-4E8D-8B1A-57C9E3767E7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F7F6A9C-1C20-4E8D-8B1A-57C9E3767E7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
